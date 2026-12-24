@@ -43,6 +43,14 @@ I'm one of the developers behind **[Cre8tive Sync](https://cre8tivesync.online)*
 <sub><a href="https://www.oxilia.online/">Open O-Xilia ↗</a></sub>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joegramming/Joegramming/main/assets/card-perdsbot-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Joegramming/Joegramming/main/assets/card-perdsbot-light.svg">
+  <img alt="Perds-Bot: A Discord actions bot: slap, hug and kiss your friends in 3D. (live)" src="https://raw.githubusercontent.com/Joegramming/Joegramming/main/assets/card-perdsbot-dark.svg" width="100%">
+</picture>
+
+<sub><a href="https://perds-bot.vercel.app">Open Perds-Bot, the Discord actions bot ↗</a></sub>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joegramming/Joegramming/main/assets/card-gradebook-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Joegramming/Joegramming/main/assets/card-gradebook-light.svg">
   <img alt="gradebook-proto: Multi-subject gradebook with terms, weights and printable reports. (live)" src="https://raw.githubusercontent.com/Joegramming/Joegramming/main/assets/card-gradebook-dark.svg" width="100%">
